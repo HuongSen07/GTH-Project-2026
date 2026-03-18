@@ -12,7 +12,7 @@ contactForm.addEventListener("submit", function (e) {
     formMessage.className = "error";
     return;
   }
-
+// Contact form validation
   formMessage.textContent = "Your information has been submitted successfully!";
   formMessage.className = "success";
   contactForm.reset();
